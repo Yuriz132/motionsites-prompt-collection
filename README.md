@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="MotionSites Prompts Collection" width="100%" />
+</p>
+
 <div align="center">
 
 # ⚡ MotionSites Prompts Collection
